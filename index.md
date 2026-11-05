@@ -18,6 +18,15 @@ Email: chen.qian_AT_sdu.edu.cn
 
 <br>
 
+## Recent Research
+
+- **Information Loss Is All You Need: TC<sup>0</sup> Pseudorandomness from Worst-Case Lattices**\
+  **Chen Qian** · *Preprint, 2026*\
+  [ePrint](https://eprint.iacr.org/2026/2752) · [arXiv](https://arxiv.org/abs/2611.05136) · [GitHub (Lean formalization of Theorem 9.9)](https://github.com/qianchen92/aft-lean-theorem99)\
+  Deterministic rounding yields a post-quantum weak pseudorandom function with joint key-and-input evaluation in TC<sup>0</sup> from worst-case lattice hardness, using fixed polynomial parameters and supporting any polynomial number of classical uniform random examples.
+
+<br>
+
 ## Academic Background
 
 - **Nov 2022 - current:** Shandong University (Researcher)
