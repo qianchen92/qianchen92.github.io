@@ -12,11 +12,6 @@ Latest Update: 6th Nov 2026&nbsp;
 
 ### 2026
 
-- **Information Loss Is All You Need: TC<sup>0</sup> Pseudorandomness from Worst-Case Lattices**\
-  **Chen Qian**\
-  *Preprint* · [ePrint](https://eprint.iacr.org/2026/2752) · [arXiv](https://arxiv.org/abs/2611.05136) · [GitHub (Lean formalization of Theorem 9.9)](https://github.com/qianchen92/aft-lean-theorem99)\
-  Deterministic rounding yields a post-quantum weak pseudorandom function with joint key-and-input evaluation in TC<sup>0</sup> from worst-case lattice hardness, using fixed polynomial parameters and supporting any polynomial number of classical uniform random examples.
-
 - **PUFF: Maximally Proactive Security for Free in Perfectly Secure MPC with Guaranteed Output Delivery**\
   Jiarui Li, Mengzhen Zou, Guidong Li, Guoyan Zhang<sup>&#42;</sup>, and **Chen Qian**<sup>&#42;</sup>\
   *EUROCRYPT 2026* · [Full version](https://eprint.iacr.org/2026/509)
@@ -32,6 +27,10 @@ Latest Update: 6th Nov 2026&nbsp;
 - **Unlinkable Public-Key Signable Updatable Encryption from Pairings**\
   Shuo Chen, Xin Li, Yao Jiang Galteland, and **Chen Qian**<sup>&#42;</sup>\
   *Inscrypt 2026 (Accepted)*
+
+- **Information Loss Is All You Need: TC<sup>0</sup> Pseudorandomness from Worst-Case Lattices**\
+  **Chen Qian**\
+  *Preprint* · [ePrint](https://eprint.iacr.org/2026/2752) · [arXiv](https://arxiv.org/abs/2611.05136) · [GitHub (Lean formalization of Theorem 9.9)](https://github.com/qianchen92/aft-lean-theorem99)
 
 ### 2024
 
