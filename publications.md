@@ -4,7 +4,7 @@ permalink: /publications/index.html
 title: Publications
 ---
 
-Latest Update: 6th Nov 2026&nbsp;
+Latest Update: 15th Nov 2026&nbsp;
 
 ## Papers
 
@@ -22,11 +22,11 @@ Latest Update: 6th Nov 2026&nbsp;
 
 - **On the Tight Multi-User Security of SLH-DSA: A Generic Lifting Approach**\
   Quan Yuan, **Chen Qian**<sup>&#42;</sup>, and Puwen Wei\
-  *Inscrypt 2026 (Accepted)*
+  *Inscrypt 2026* · LNCS 17227, pp. 72–94 · [Publisher version](https://doi.org/10.1007/978-981-92-7681-3_4)
 
 - **Unlinkable Public-Key Signable Updatable Encryption from Pairings**\
   Shuo Chen, Xin Li, Yao Jiang Galteland, and **Chen Qian**<sup>&#42;</sup>\
-  *Inscrypt 2026 (Accepted)*
+  *Inscrypt 2026* · LNCS 17227, pp. 158–187 · [Publisher version](https://doi.org/10.1007/978-981-92-7681-3_8)
 
 - **Information Loss Is All You Need: TC<sup>0</sup> Pseudorandomness from Worst-Case Lattices**\
   **Chen Qian**\
