@@ -26,7 +26,7 @@ Email: chen.qian_AT_sdu.edu.cn
 
 - **Adaptively-Secure Proxy Re-Encryption with Tight Security**\
   **Chen Qian**, Shuo Chen, and Shuai Han\
-  *ASIACRYPT 2026* · LNCS 17323, pp. 161–192 · [Publisher version (DOI)](https://doi.org/10.1007/978-3-032-45153-8_6) · [ePrint](https://eprint.iacr.org/2026/605)
+  *ASIACRYPT 2026* · [Publisher version (DOI)](https://doi.org/10.1007/978-3-032-45153-8_6) · [ePrint](https://eprint.iacr.org/2026/605)
 
 <br>
 
