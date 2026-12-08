@@ -18,15 +18,15 @@ Latest Update: 8th Dec 2026&nbsp;
 
 - **Adaptively-Secure Proxy Re-Encryption with Tight Security**\
   **Chen Qian**<sup>&#42;</sup>, Shuo Chen, and Shuai Han\
-  *ASIACRYPT 2026* · Part II, LNCS 17323, pp. 161–192 (Springer, 2027; first online 2 Dec 2026) · [Publisher version (DOI)](https://doi.org/10.1007/978-3-032-45153-8_6) · [Full version](https://eprint.iacr.org/2026/605)
+  *ASIACRYPT 2026* · [Publisher version (DOI)](https://doi.org/10.1007/978-3-032-45153-8_6) · [Full version](https://eprint.iacr.org/2026/605)
 
 - **On the Tight Multi-User Security of SLH-DSA: A Generic Lifting Approach**\
   Quan Yuan, **Chen Qian**<sup>&#42;</sup>, and Puwen Wei\
-  *Inscrypt 2026* · LNCS 17227, pp. 72–94 · [Publisher version](https://doi.org/10.1007/978-981-92-7681-3_4)
+  *Inscrypt 2026* · [Publisher version](https://doi.org/10.1007/978-981-92-7681-3_4)
 
 - **Unlinkable Public-Key Signable Updatable Encryption from Pairings**\
   Shuo Chen, Xin Li, Yao Jiang Galteland, and **Chen Qian**<sup>&#42;</sup>\
-  *Inscrypt 2026* · LNCS 17227, pp. 158–187 · [Publisher version](https://doi.org/10.1007/978-981-92-7681-3_8)
+  *Inscrypt 2026* · [Publisher version](https://doi.org/10.1007/978-981-92-7681-3_8)
 
 - **Information Loss Is All You Need: TC<sup>0</sup> Pseudorandomness from Worst-Case Lattices**\
   **Chen Qian**\
