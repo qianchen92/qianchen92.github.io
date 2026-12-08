@@ -24,6 +24,10 @@ Email: chen.qian_AT_sdu.edu.cn
   **Chen Qian** · *Preprint, 2026*\
   [ePrint](https://eprint.iacr.org/2026/2752) · [arXiv](https://arxiv.org/abs/2611.05136) · [GitHub (Lean formalization of Theorem 9.9)](https://github.com/qianchen92/aft-lean-theorem99)
 
+- **Adaptively-Secure Proxy Re-Encryption with Tight Security**\
+  **Chen Qian**, Shuo Chen, and Shuai Han\
+  *ASIACRYPT 2026* · LNCS 17323, pp. 161–192 · [Publisher version (DOI)](https://doi.org/10.1007/978-3-032-45153-8_6) · [ePrint](https://eprint.iacr.org/2026/605)
+
 <br>
 
 ## Academic Background
