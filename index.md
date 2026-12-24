@@ -20,6 +20,10 @@ Email: chen.qian_AT_sdu.edu.cn
 
 ## Recent Research
 
+- **CUBE: Communication-Efficient Perfectly Secure Layered MPC with Guaranteed Output Delivery**\
+  Jiarui Li, Guidong Li, Yuan Su, Wei Tang, Hai Lin, **Chen Qian**, and Guoyan Zhang\
+  *USENIX Security 2027 (Accepted)*
+
 - **Information Loss Is All You Need: TC<sup>0</sup> Pseudorandomness from Worst-Case Lattices**\
   **Chen Qian** · *Preprint, 2026*\
   [ePrint](https://eprint.iacr.org/2026/2752) · [arXiv](https://arxiv.org/abs/2611.05136) · [GitHub (Lean formalization of Theorem 9.9)](https://github.com/qianchen92/aft-lean-theorem99)
