@@ -4,11 +4,17 @@ permalink: /publications/index.html
 title: Publications
 ---
 
-Latest Update: 8th Dec 2026&nbsp;
+Latest Update: 24th Dec 2026&nbsp;
 
 ## Papers
 
 <sup>&#42;</sup> Corresponding author. “alphabetic order” indicates that authors are listed alphabetically by surname.
+
+### 2027
+
+- **CUBE: Communication-Efficient Perfectly Secure Layered MPC with Guaranteed Output Delivery**\
+  Jiarui Li, Guidong Li, Yuan Su, Wei Tang, Hai Lin, **Chen Qian**, and Guoyan Zhang\
+  *USENIX Security 2027 (Accepted)*
 
 ### 2026
 
