@@ -13,8 +13,9 @@ Latest Update: 24th Dec 2026&nbsp;
 ### 2027
 
 - **CUBE: Communication-Efficient Perfectly Secure Layered MPC with Guaranteed Output Delivery**\
-  Jiarui Li, Guidong Li, Yuan Su, Wei Tang, Hai Lin, **Chen Qian**, and Guoyan Zhang\
-  *USENIX Security 2027 (Accepted)*
+  Jiarui Li<sup>&#8224;</sup>, **Chen Qian**<sup>&#8224;</sup>, Guidong Li, Yuan Su, Wei Tang, Hai Lin, and Guoyan Zhang<sup>&#42;</sup>\
+  *USENIX Security 2027 (Accepted)*\
+  <sup>&#8224;</sup> Equal contribution. <sup>&#42;</sup> Corresponding author.
 
 ### 2026
 
