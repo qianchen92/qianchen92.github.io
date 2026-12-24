@@ -8,14 +8,13 @@ Latest Update: 24th Dec 2026&nbsp;
 
 ## Papers
 
-<sup>&#42;</sup> Corresponding author. “alphabetic order” indicates that authors are listed alphabetically by surname.
+<sup>&#8224;</sup> Equal contribution (co-first authors). <sup>&#42;</sup> Corresponding author. “alphabetic order” indicates that authors are listed alphabetically by surname.
 
 ### 2027
 
 - **CUBE: Communication-Efficient Perfectly Secure Layered MPC with Guaranteed Output Delivery**\
   Jiarui Li<sup>&#8224;</sup>, **Chen Qian**<sup>&#8224;</sup>, Guidong Li, Yuan Su, Wei Tang, Hai Lin, and Guoyan Zhang<sup>&#42;</sup>\
-  *USENIX Security 2027 (Accepted)*\
-  <sup>&#8224;</sup> Equal contribution. <sup>&#42;</sup> Corresponding author.
+  *USENIX Security 2027 (Accepted)*
 
 ### 2026
 
